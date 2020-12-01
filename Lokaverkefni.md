@@ -1,2 +1,2 @@
 Mynd af Jólatré
-![Mynd af Jólatré](/Darri-Jólatré.png)
+![Mynd af Jólatré](Darri-Jólatré.png)
